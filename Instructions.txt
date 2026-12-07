@@ -1,0 +1,54 @@
+Deliverables (You can also refer to attached (Medicare_Usecase PDF file):
+
+You are required to build a prototype AI-powered follow-up agent using Agentic AI concepts to analyze patient data, identify clinical risks, and generate prioritized follow-up actions.
+ 
+Please ensure the following are completed and submitted:
+
+Submit a single Jupyter Notebook (.ipynb) file.
+Keep all notebook cells executed with outputs visible.
+Place the patient_data.csv file in the same directory as the notebook.
+Ensure the notebook runs end-to-end without errors when executed from the top.
+
+Mandatory Tasks to Complete:
+
+Your notebook must include the following sections:
+
+Task 1 — Data Loading & Exploratory Analysis
+Load and inspect the dataset.
+Perform exploratory analysis and identify important observations.
+Task 2 — Define Agent Tools
+Create tools/functions the agent can use for patient analysis and risk evaluation.
+Task 3 — Implement the Agentic Loop
+Build an LLM-driven agent workflow capable of orchestrating tool calls autonomously.
+The decision-making process must rely on an LLM API (OpenAI, Anthropic, Grok, etc.).
+Avoid hardcoded clinical decision logic where LLM reasoning is expected.
+Task 4 — Single Patient Analysis
+Demonstrate detailed analysis for an individual patient record.
+Generate clinical risk insights and follow-up recommendations.
+Task 5 — Missed Appointment Follow-Up
+Identify patients who missed appointments.
+Generate prioritized follow-up actions and recommendations.
+ 
+
+Technical Constraints
+
+Please adhere to the following requirements strictly:
+
+Total code length (excluding markdown and comments) must not exceed 250 lines.
+API keys may be masked or hidden before submission.
+The implementation should remain self-contained and reproducible.
+ 
+
+Dataset Fields Included
+
+The dataset contains patient details including:
+
+Demographics
+Diagnosis and medications
+Lab test results
+Appointment history
+Vital signs
+Clinical notes
+ 
+
+Please ensure the submission is complete, properly structured, and executable without modification.
